@@ -1,0 +1,86 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 1600px;
+}
+
+th, td {
+    border: 1px solid #4a6cff;
+    padding: 6px;
+    text-align: center;
+    font-size: 13px;
+    vertical-align: middle;
+}
+
+/* ---------------- SIDE HEADINGS ---------------- */
+.side {
+    background: #E2E2E2 !important;
+    font-weight: bold;
+}
+
+/* ---------------- TIMING ROWS ---------------- */
+tr.theory-time > td {
+    background: #CCCCFF !important;
+}
+
+tr.lab-time > td {
+    background: #99CCFF !important;
+}
+
+/* ---------------- THEORY CONTENT ROWS ---------------- */
+/* Force beige on EVERY cell (including empty ones) */
+tr.theory-row > td {
+    background: #FFFFCC !important;
+}
+
+/* Keep green slots green */
+tr.theory-row > td.green {
+    background: #CCFF33 !important;
+}
+
+/* Keep lunch grey */
+tr.theory-row > td.lunch {
+    background: #E2E2E2 !important;
+    font-weight: bold;
+}
+
+/* ---------------- LAB CONTENT ROWS ---------------- */
+.lab-cell {
+    background: #F9EFA4;
+}
+
+/* ---------------- GREEN SLOTS ---------------- */
+.green {
+    background: #CCFF33;
+}
+
+/* ---------------- LUNCH ---------------- */
+.lunch {
+    background: #E2E2E2;
+    font-weight: bold;
+}
+/* FULL fill for LAB rows (no white gaps) */
+tr.lab-row > td {
+    background: #F9EFA4 !important;
+}
+
+/* Keep green labs green */
+tr.lab-row > td.green {
+    background: #CCFF33 !important;
+}
+
+/* Keep lunch grey */
+tr.lab-row > td.lunch {
+    background: #E2E2E2 !important;
+    font-weight: bold;
+}
+
+/* Side column still grey */
+tr.lab-row > td.side {
+    background: #E2E2E2 !important;
+}
+
